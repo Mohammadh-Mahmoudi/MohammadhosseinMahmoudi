@@ -20,7 +20,7 @@ Passionate about building real-world embedded solutions, working with microcontr
 ---
 
 ## 📫 Contact
-- **Email:** mohammadh_mahmoudi81@gmail.com
+- **Email:** mohammadh.mahmoudi81@gmail.com
 - **LinkedIn:** www.linkedin.com/in/mohammadhossein-mahmoudi-40309424sel  
 
 ---
